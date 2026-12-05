@@ -19,7 +19,7 @@ window.SITE = {
   ],
   whatsappNumber: '243976812879',              // numéro WhatsApp, chiffres seulement, avec l'indicatif
   whatsappDisplay: '+243 976 812 879',         // même numéro, tel qu'affiché sur la page
-  email: 'mugishokasongo@icloud.com',          // adresse e-mail (vide = ligne masquée)
+  email: 'contact@raymkas.com',                  // adresse e-mail (vide = ligne masquée)
   overviewColor: '#1d3a3a',                    // couleur de la page avant/après le parcours
 };
 
