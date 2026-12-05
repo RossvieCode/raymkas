@@ -44,6 +44,7 @@
     el.href = mailto; el.hidden = false;
     if (!el.textContent.trim()) el.textContent = SITE.email;
   });
+  document.querySelectorAll('[data-email-addr]').forEach(el => { el.textContent = SITE.email || ''; });
   $('#hudTotal').textContent = pad(STOPS.length);
   document.documentElement.style.setProperty('--bg', SITE.overviewColor);
 

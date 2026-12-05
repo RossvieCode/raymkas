@@ -37,6 +37,7 @@
     'faq.moreTitle': ['Une autre question ?', 'Another question?'],
     'faq.moreText': ['Mugisho te répond directement sur WhatsApp, ou par e-mail.', 'Mugisho answers you directly on WhatsApp, or by email.'],
     'faq.moreBtn': ['Poser ma question', 'Ask my question'],
+    'faq.mailLabel': ['Écris-nous par e-mail', 'Email us'],
     'faq.moreMsg': ['Bonjour {brand}, j’ai une question : ', 'Hello {brand}, I have a question: '],
     'cta.title': ['On part quand ?', 'When do we leave?'],
     'cta.text': ['Choisis ta formule : on te répond sur WhatsApp avec le programme, le prix et les dates.',
